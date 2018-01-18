@@ -1,0 +1,13 @@
+
+### docker-compose.yaml:
+Purpose: how to build a more complex app by “connecting” several containers.  
+Key fields:
+* version: defines the version of composing to use.  Not just decoration; changes behavior; placed at the beginning of the file
+* services: parent tag listing all containers which will run
+* build: if the container needs to be built; points to dockerfile directory and other options
+* command: same as CMD for the container above; keep here only if using compose
+* volumes: list volumes to be used; array possible; global “/” definition possible
+* ports: HOST:CONTAINER ports defined for container’s app; array possible
+* image: needed if build isn’t required
+* networks: define network(s) to communicate between containers.; array possible; global “/” definition possible
+* environment: sets ENV variables in the container; array possible
