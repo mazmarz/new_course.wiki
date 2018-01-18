@@ -36,7 +36,7 @@ docker volume ls/create/inspect
 
 #### Network notes:
 
-The basic network is a Linux bridged network.  If no network is dined, one used the default network however discover (dns) isn't active on this network. 
+The basic network is a Linux bridged network.  If no network is defined, one used the default network, however, discover (dns) isn't active on the default network. 
 Unlike volumes, networks need to be already created to attach a container to it: --network=$network_name.  With docker network create one should use
 the --subnet argument to specify the network one wants to use.
 
