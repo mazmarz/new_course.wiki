@@ -20,3 +20,23 @@ Key fields:
 * environment: sets ENV variables in the container; array possible
 * depends_on: ensure run sequence if there is a dependency between them
 
+#### Volume notes:
+
+Volumes can be named or unnamed.  To create an unamed volume, simply don't specify the name but only the mount point: 
+  volumes:                                                                                                                                                                                    
+     - php:/var/html/htdocs   
+as opposed to:
+  volumes:                                                                                                                                                                                    
+     - :/var/html/htdocs   
+
+On the command line either the -v or the --mount flags are used. --mount takes source=$source,targe=$target key pairs while
+-v takes $source:$target arguments
+
+docker volume ls/create/inspect
+
+#### Network notes:
+
+The basic network is a Linux bridged network.  If no network is dined, one used the default network however discover (dns) isn't active on this network. 
+Unlike volumes, networks need to be already created to attach a container to it: --network=$network_name.  With docker network create one should use
+the --subnet argument to specify the network one wants to use.
+
