@@ -23,12 +23,15 @@ Key fields:
 #### Volume notes:
 
 Volumes can be named or unnamed.  To create an unamed volume, simply don't specify the name but only the mount point: 
+
   volumes:                                                                                                                                                                                    
      - php:/var/html/htdocs   
 as opposed to:
+
   volumes:                                                                                                                                                                                    
      - :/var/html/htdocs   
 note if you pass it a local directory you get a bind for your volume to a local directory:
+
   volumes:
      - /opt/docker/lib:/var/html/htdocs
 
