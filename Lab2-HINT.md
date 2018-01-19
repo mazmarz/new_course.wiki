@@ -28,6 +28,9 @@ Volumes can be named or unnamed.  To create an unamed volume, simply don't speci
 as opposed to:
   volumes:                                                                                                                                                                                    
      - :/var/html/htdocs   
+note if you pass it a local directory you get a bind for your volume to a local directory:
+  volumes:
+     - /opt/docker/lib:/var/html/htdocs
 
 On the command line either the -v or the --mount flags are used. --mount takes source=$source,targe=$target key pairs while
 -v takes $source:$target arguments
